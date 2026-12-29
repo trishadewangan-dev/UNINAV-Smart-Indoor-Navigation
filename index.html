@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UNINAV – Smart Indoor Navigation System</title>
+    <meta name="description" content="AI-Powered Smart Indoor Navigation & Campus Intelligence Platform with interactive multi-floor indoor routing, QR scanning, and AI Blaster." />
+    <meta property="og:title" content="UNINAV – Smart Indoor Navigation System" />
+    <meta property="og:description" content="AI-Powered Smart Indoor Navigation & Campus Intelligence Platform with interactive multi-floor indoor routing, QR scanning, and AI Blaster." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#142D24" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="manifest" href="/manifest.json" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('uninav_theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8F7F0] dark:bg-[#101A15] text-[#17231D] dark:text-[#F3F7F4] antialiased selection:bg-[#10B981] selection:text-white transition-colors duration-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

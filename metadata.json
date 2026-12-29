@@ -1,0 +1,6 @@
+{
+  "name": "UNINAV – Smart Indoor Navigation System",
+  "description": "AI-Powered Smart Indoor Navigation & Campus Intelligence Platform with interactive multi-floor indoor routing, QR scanning, and AI Blaster.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
