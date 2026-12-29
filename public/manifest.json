@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "UNINAV – Smart Indoor Navigation System",
+  "short_name": "UNINAV",
+  "description": "AI-Powered Smart Indoor Navigation & Campus Intelligence Platform",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#142D24",
+  "theme_color": "#142D24",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
